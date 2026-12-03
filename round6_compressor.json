@@ -1,0 +1,41 @@
+{
+  "train_rows_equal_size": 16000,
+  "held_out_high_rpm_rows": 3482,
+  "max_train_rpm": 2988,
+  "replacement_pairs": 518,
+  "matching": "Minimum total squared RPM difference within exact recorded label and sensor mount.",
+  "matched_rpm_gap": {
+    "exact": 1,
+    "median": 44.0,
+    "mean": 48.97876447876448,
+    "p90": 77.30000000000001,
+    "max": 151
+  },
+  "train_without_compressors": {
+    "samples": 3482,
+    "healthy_support": 1013,
+    "macro_f1": 0.934967961890246,
+    "healthy_f1": 0.8949152542372881,
+    "healthy_as_misalignment": 81
+  },
+  "train_with_116_exact_matches": {
+    "samples": 3482,
+    "healthy_support": 1013,
+    "macro_f1": 0.9354904705241012,
+    "healthy_f1": 0.896484375,
+    "healthy_as_misalignment": 75
+  },
+  "train_with_518_approximate_matches": {
+    "samples": 3482,
+    "macro_f1": 0.9473546475143021,
+    "healthy_f1": 0.9171912832929782,
+    "healthy_as_misalignment": 47
+  },
+  "train_with_518_added": {
+    "samples": 3482,
+    "healthy_support": 1013,
+    "macro_f1": 0.9498583152917071,
+    "healthy_f1": 0.9207729468599034,
+    "healthy_as_misalignment": 42
+  }
+}

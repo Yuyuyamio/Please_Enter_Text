@@ -1,0 +1,898 @@
+{
+  "entire_motor_base": {
+    "held_rows": 5974,
+    "training_rows": 14026,
+    "models": {
+      "v6_045": {
+        "macro_f1": 0.9440270223816031,
+        "per_label_f1": {
+          "healthy": 0.9139072847682119,
+          "imbalance": 0.9451553930530164,
+          "misalignment": 0.9668292682926829,
+          "bearing_fault": 0.9221272554605888,
+          "looseness": 0.9721159103335156
+        },
+        "bearing": {
+          "rows": 5974,
+          "bearing_support": 1116,
+          "predicted_bearing": 990,
+          "true_positives": 971,
+          "false_negatives": 145,
+          "false_positives": 19,
+          "bearing_to_healthy": 141,
+          "healthy_to_bearing": 10,
+          "healthy_bearing_pair_errors": 151,
+          "f1": 0.9221272554605888,
+          "precision": 0.9808080808080808,
+          "recall": 0.8700716845878136,
+          "by_mount": {
+            "motor_base": {
+              "rows": 5974,
+              "bearing_support": 1116,
+              "predicted_bearing": 990,
+              "true_positives": 971,
+              "false_negatives": 145,
+              "false_positives": 19,
+              "bearing_to_healthy": 141,
+              "healthy_to_bearing": 10,
+              "healthy_bearing_pair_errors": 151,
+              "f1": 0.9221272554605888,
+              "precision": 0.9808080808080808,
+              "recall": 0.8700716845878136
+            }
+          }
+        },
+        "healthy_as_misalignment": 3,
+        "changes_from_v6": {
+          "bearing_rescued": 0,
+          "bearing_new_misses": 0,
+          "false_alarms_added": 0,
+          "false_alarms_removed": 0,
+          "healthy_false_alarms_added": 0
+        }
+      },
+      "continuous_physical_50": {
+        "macro_f1": 0.9436116567613582,
+        "per_label_f1": {
+          "healthy": 0.9129399311987298,
+          "imbalance": 0.9451553930530164,
+          "misalignment": 0.9673330082886397,
+          "bearing_fault": 0.9205140409328891,
+          "looseness": 0.9721159103335156
+        },
+        "bearing": {
+          "rows": 5974,
+          "bearing_support": 1116,
+          "predicted_bearing": 985,
+          "true_positives": 967,
+          "false_negatives": 149,
+          "false_positives": 18,
+          "bearing_to_healthy": 145,
+          "healthy_to_bearing": 10,
+          "healthy_bearing_pair_errors": 155,
+          "f1": 0.9205140409328891,
+          "precision": 0.9817258883248731,
+          "recall": 0.8664874551971327,
+          "by_mount": {
+            "motor_base": {
+              "rows": 5974,
+              "bearing_support": 1116,
+              "predicted_bearing": 985,
+              "true_positives": 967,
+              "false_negatives": 149,
+              "false_positives": 18,
+              "bearing_to_healthy": 145,
+              "healthy_to_bearing": 10,
+              "healthy_bearing_pair_errors": 155,
+              "f1": 0.9205140409328891,
+              "precision": 0.9817258883248731,
+              "recall": 0.8664874551971327
+            }
+          }
+        },
+        "healthy_as_misalignment": 3,
+        "changes_from_v6": {
+          "bearing_rescued": 2,
+          "bearing_new_misses": 6,
+          "false_alarms_added": 1,
+          "false_alarms_removed": 2,
+          "healthy_false_alarms_added": 1
+        }
+      },
+      "continuous_physical_75": {
+        "macro_f1": 0.943704809086112,
+        "per_label_f1": {
+          "healthy": 0.9134233518665608,
+          "imbalance": 0.9451553930530164,
+          "misalignment": 0.9673330082886397,
+          "bearing_fault": 0.9210275927687916,
+          "looseness": 0.9715846994535519
+        },
+        "bearing": {
+          "rows": 5974,
+          "bearing_support": 1116,
+          "predicted_bearing": 986,
+          "true_positives": 968,
+          "false_negatives": 148,
+          "false_positives": 18,
+          "bearing_to_healthy": 143,
+          "healthy_to_bearing": 10,
+          "healthy_bearing_pair_errors": 153,
+          "f1": 0.9210275927687916,
+          "precision": 0.9817444219066938,
+          "recall": 0.8673835125448028,
+          "by_mount": {
+            "motor_base": {
+              "rows": 5974,
+              "bearing_support": 1116,
+              "predicted_bearing": 986,
+              "true_positives": 968,
+              "false_negatives": 148,
+              "false_positives": 18,
+              "bearing_to_healthy": 143,
+              "healthy_to_bearing": 10,
+              "healthy_bearing_pair_errors": 153,
+              "f1": 0.9210275927687916,
+              "precision": 0.9817444219066938,
+              "recall": 0.8673835125448028
+            }
+          }
+        },
+        "healthy_as_misalignment": 3,
+        "changes_from_v6": {
+          "bearing_rescued": 4,
+          "bearing_new_misses": 7,
+          "false_alarms_added": 1,
+          "false_alarms_removed": 2,
+          "healthy_false_alarms_added": 1
+        }
+      },
+      "continuous_transient_50": {
+        "macro_f1": 0.9436116567613582,
+        "per_label_f1": {
+          "healthy": 0.9129399311987298,
+          "imbalance": 0.9451553930530164,
+          "misalignment": 0.9673330082886397,
+          "bearing_fault": 0.9205140409328891,
+          "looseness": 0.9721159103335156
+        },
+        "bearing": {
+          "rows": 5974,
+          "bearing_support": 1116,
+          "predicted_bearing": 985,
+          "true_positives": 967,
+          "false_negatives": 149,
+          "false_positives": 18,
+          "bearing_to_healthy": 145,
+          "healthy_to_bearing": 10,
+          "healthy_bearing_pair_errors": 155,
+          "f1": 0.9205140409328891,
+          "precision": 0.9817258883248731,
+          "recall": 0.8664874551971327,
+          "by_mount": {
+            "motor_base": {
+              "rows": 5974,
+              "bearing_support": 1116,
+              "predicted_bearing": 985,
+              "true_positives": 967,
+              "false_negatives": 149,
+              "false_positives": 18,
+              "bearing_to_healthy": 145,
+              "healthy_to_bearing": 10,
+              "healthy_bearing_pair_errors": 155,
+              "f1": 0.9205140409328891,
+              "precision": 0.9817258883248731,
+              "recall": 0.8664874551971327
+            }
+          }
+        },
+        "healthy_as_misalignment": 3,
+        "changes_from_v6": {
+          "bearing_rescued": 2,
+          "bearing_new_misses": 6,
+          "false_alarms_added": 1,
+          "false_alarms_removed": 2,
+          "healthy_false_alarms_added": 1
+        }
+      },
+      "continuous_transient_75": {
+        "macro_f1": 0.9432025724881763,
+        "per_label_f1": {
+          "healthy": 0.9129399311987298,
+          "imbalance": 0.9451553930530164,
+          "misalignment": 0.9673330082886397,
+          "bearing_fault": 0.9195621132793907,
+          "looseness": 0.9710224166211044
+        },
+        "bearing": {
+          "rows": 5974,
+          "bearing_support": 1116,
+          "predicted_bearing": 985,
+          "true_positives": 966,
+          "false_negatives": 150,
+          "false_positives": 19,
+          "bearing_to_healthy": 145,
+          "healthy_to_bearing": 10,
+          "healthy_bearing_pair_errors": 155,
+          "f1": 0.9195621132793907,
+          "precision": 0.9807106598984772,
+          "recall": 0.8655913978494624,
+          "by_mount": {
+            "motor_base": {
+              "rows": 5974,
+              "bearing_support": 1116,
+              "predicted_bearing": 985,
+              "true_positives": 966,
+              "false_negatives": 150,
+              "false_positives": 19,
+              "bearing_to_healthy": 145,
+              "healthy_to_bearing": 10,
+              "healthy_bearing_pair_errors": 155,
+              "f1": 0.9195621132793907,
+              "precision": 0.9807106598984772,
+              "recall": 0.8655913978494624
+            }
+          }
+        },
+        "healthy_as_misalignment": 3,
+        "changes_from_v6": {
+          "bearing_rescued": 3,
+          "bearing_new_misses": 8,
+          "false_alarms_added": 2,
+          "false_alarms_removed": 2,
+          "healthy_false_alarms_added": 1
+        }
+      }
+    },
+    "calibration": {
+      "fit_rows": 11220,
+      "calibration_rows": 2806,
+      "calibration_scope": "all_available_mounts",
+      "bearing_prior": 0.18246614397719174
+    }
+  },
+  "entire_compressor": {
+    "held_rows": 4000,
+    "training_rows": 16000,
+    "models": {
+      "v6_045": {
+        "macro_f1": 0.9352735539325184,
+        "per_label_f1": {
+          "healthy": 0.8957464553794829,
+          "imbalance": 0.9341935483870968,
+          "misalignment": 0.9116022099447514,
+          "bearing_fault": 0.9547141796585004,
+          "looseness": 0.9801113762927606
+        },
+        "bearing": {
+          "rows": 4000,
+          "bearing_support": 693,
+          "predicted_bearing": 654,
+          "true_positives": 643,
+          "false_negatives": 50,
+          "false_positives": 11,
+          "bearing_to_healthy": 41,
+          "healthy_to_bearing": 6,
+          "healthy_bearing_pair_errors": 47,
+          "f1": 0.9547141796585004,
+          "precision": 0.9831804281345565,
+          "recall": 0.9278499278499278,
+          "by_mount": {
+            "bearing_housing": {
+              "rows": 2808,
+              "bearing_support": 488,
+              "predicted_bearing": 471,
+              "true_positives": 464,
+              "false_negatives": 24,
+              "false_positives": 7,
+              "bearing_to_healthy": 19,
+              "healthy_to_bearing": 4,
+              "healthy_bearing_pair_errors": 23,
+              "f1": 0.9676746611053181,
+              "precision": 0.9851380042462845,
+              "recall": 0.9508196721311475
+            },
+            "motor_base": {
+              "rows": 1192,
+              "bearing_support": 205,
+              "predicted_bearing": 183,
+              "true_positives": 179,
+              "false_negatives": 26,
+              "false_positives": 4,
+              "bearing_to_healthy": 22,
+              "healthy_to_bearing": 2,
+              "healthy_bearing_pair_errors": 24,
+              "f1": 0.9226804123711341,
+              "precision": 0.9781420765027322,
+              "recall": 0.8731707317073171
+            }
+          }
+        },
+        "healthy_as_misalignment": 89,
+        "changes_from_v6": {
+          "bearing_rescued": 0,
+          "bearing_new_misses": 0,
+          "false_alarms_added": 0,
+          "false_alarms_removed": 0,
+          "healthy_false_alarms_added": 0
+        }
+      },
+      "continuous_physical_50": {
+        "macro_f1": 0.9348294114370066,
+        "per_label_f1": {
+          "healthy": 0.895,
+          "imbalance": 0.9341935483870968,
+          "misalignment": 0.9109730848861284,
+          "bearing_fault": 0.9538690476190477,
+          "looseness": 0.9801113762927606
+        },
+        "bearing": {
+          "rows": 4000,
+          "bearing_support": 693,
+          "predicted_bearing": 651,
+          "true_positives": 641,
+          "false_negatives": 52,
+          "false_positives": 10,
+          "bearing_to_healthy": 43,
+          "healthy_to_bearing": 5,
+          "healthy_bearing_pair_errors": 48,
+          "f1": 0.9538690476190477,
+          "precision": 0.9846390168970814,
+          "recall": 0.924963924963925,
+          "by_mount": {
+            "bearing_housing": {
+              "rows": 2808,
+              "bearing_support": 488,
+              "predicted_bearing": 471,
+              "true_positives": 464,
+              "false_negatives": 24,
+              "false_positives": 7,
+              "bearing_to_healthy": 19,
+              "healthy_to_bearing": 4,
+              "healthy_bearing_pair_errors": 23,
+              "f1": 0.9676746611053181,
+              "precision": 0.9851380042462845,
+              "recall": 0.9508196721311475
+            },
+            "motor_base": {
+              "rows": 1192,
+              "bearing_support": 205,
+              "predicted_bearing": 180,
+              "true_positives": 177,
+              "false_negatives": 28,
+              "false_positives": 3,
+              "bearing_to_healthy": 24,
+              "healthy_to_bearing": 1,
+              "healthy_bearing_pair_errors": 25,
+              "f1": 0.9194805194805195,
+              "precision": 0.9833333333333333,
+              "recall": 0.8634146341463415
+            }
+          }
+        },
+        "healthy_as_misalignment": 90,
+        "changes_from_v6": {
+          "bearing_rescued": 0,
+          "bearing_new_misses": 2,
+          "false_alarms_added": 0,
+          "false_alarms_removed": 1,
+          "healthy_false_alarms_added": 0
+        }
+      },
+      "continuous_physical_75": {
+        "macro_f1": 0.9351410386334293,
+        "per_label_f1": {
+          "healthy": 0.895,
+          "imbalance": 0.9341935483870968,
+          "misalignment": 0.9109730848861284,
+          "bearing_fault": 0.9546468401486989,
+          "looseness": 0.9808917197452229
+        },
+        "bearing": {
+          "rows": 4000,
+          "bearing_support": 693,
+          "predicted_bearing": 652,
+          "true_positives": 642,
+          "false_negatives": 51,
+          "false_positives": 10,
+          "bearing_to_healthy": 43,
+          "healthy_to_bearing": 5,
+          "healthy_bearing_pair_errors": 48,
+          "f1": 0.9546468401486989,
+          "precision": 0.9846625766871165,
+          "recall": 0.9264069264069265,
+          "by_mount": {
+            "bearing_housing": {
+              "rows": 2808,
+              "bearing_support": 488,
+              "predicted_bearing": 471,
+              "true_positives": 464,
+              "false_negatives": 24,
+              "false_positives": 7,
+              "bearing_to_healthy": 19,
+              "healthy_to_bearing": 4,
+              "healthy_bearing_pair_errors": 23,
+              "f1": 0.9676746611053181,
+              "precision": 0.9851380042462845,
+              "recall": 0.9508196721311475
+            },
+            "motor_base": {
+              "rows": 1192,
+              "bearing_support": 205,
+              "predicted_bearing": 181,
+              "true_positives": 178,
+              "false_negatives": 27,
+              "false_positives": 3,
+              "bearing_to_healthy": 24,
+              "healthy_to_bearing": 1,
+              "healthy_bearing_pair_errors": 25,
+              "f1": 0.9222797927461139,
+              "precision": 0.9834254143646409,
+              "recall": 0.8682926829268293
+            }
+          }
+        },
+        "healthy_as_misalignment": 90,
+        "changes_from_v6": {
+          "bearing_rescued": 1,
+          "bearing_new_misses": 2,
+          "false_alarms_added": 0,
+          "false_alarms_removed": 1,
+          "healthy_false_alarms_added": 0
+        }
+      },
+      "continuous_transient_50": {
+        "macro_f1": 0.9348294114370066,
+        "per_label_f1": {
+          "healthy": 0.895,
+          "imbalance": 0.9341935483870968,
+          "misalignment": 0.9109730848861284,
+          "bearing_fault": 0.9538690476190477,
+          "looseness": 0.9801113762927606
+        },
+        "bearing": {
+          "rows": 4000,
+          "bearing_support": 693,
+          "predicted_bearing": 651,
+          "true_positives": 641,
+          "false_negatives": 52,
+          "false_positives": 10,
+          "bearing_to_healthy": 43,
+          "healthy_to_bearing": 5,
+          "healthy_bearing_pair_errors": 48,
+          "f1": 0.9538690476190477,
+          "precision": 0.9846390168970814,
+          "recall": 0.924963924963925,
+          "by_mount": {
+            "bearing_housing": {
+              "rows": 2808,
+              "bearing_support": 488,
+              "predicted_bearing": 471,
+              "true_positives": 464,
+              "false_negatives": 24,
+              "false_positives": 7,
+              "bearing_to_healthy": 19,
+              "healthy_to_bearing": 4,
+              "healthy_bearing_pair_errors": 23,
+              "f1": 0.9676746611053181,
+              "precision": 0.9851380042462845,
+              "recall": 0.9508196721311475
+            },
+            "motor_base": {
+              "rows": 1192,
+              "bearing_support": 205,
+              "predicted_bearing": 180,
+              "true_positives": 177,
+              "false_negatives": 28,
+              "false_positives": 3,
+              "bearing_to_healthy": 24,
+              "healthy_to_bearing": 1,
+              "healthy_bearing_pair_errors": 25,
+              "f1": 0.9194805194805195,
+              "precision": 0.9833333333333333,
+              "recall": 0.8634146341463415
+            }
+          }
+        },
+        "healthy_as_misalignment": 90,
+        "changes_from_v6": {
+          "bearing_rescued": 0,
+          "bearing_new_misses": 2,
+          "false_alarms_added": 0,
+          "false_alarms_removed": 1,
+          "healthy_false_alarms_added": 0
+        }
+      },
+      "continuous_transient_75": {
+        "macro_f1": 0.9348294114370066,
+        "per_label_f1": {
+          "healthy": 0.895,
+          "imbalance": 0.9341935483870968,
+          "misalignment": 0.9109730848861284,
+          "bearing_fault": 0.9538690476190477,
+          "looseness": 0.9801113762927606
+        },
+        "bearing": {
+          "rows": 4000,
+          "bearing_support": 693,
+          "predicted_bearing": 651,
+          "true_positives": 641,
+          "false_negatives": 52,
+          "false_positives": 10,
+          "bearing_to_healthy": 43,
+          "healthy_to_bearing": 5,
+          "healthy_bearing_pair_errors": 48,
+          "f1": 0.9538690476190477,
+          "precision": 0.9846390168970814,
+          "recall": 0.924963924963925,
+          "by_mount": {
+            "bearing_housing": {
+              "rows": 2808,
+              "bearing_support": 488,
+              "predicted_bearing": 471,
+              "true_positives": 464,
+              "false_negatives": 24,
+              "false_positives": 7,
+              "bearing_to_healthy": 19,
+              "healthy_to_bearing": 4,
+              "healthy_bearing_pair_errors": 23,
+              "f1": 0.9676746611053181,
+              "precision": 0.9851380042462845,
+              "recall": 0.9508196721311475
+            },
+            "motor_base": {
+              "rows": 1192,
+              "bearing_support": 205,
+              "predicted_bearing": 180,
+              "true_positives": 177,
+              "false_negatives": 28,
+              "false_positives": 3,
+              "bearing_to_healthy": 24,
+              "healthy_to_bearing": 1,
+              "healthy_bearing_pair_errors": 25,
+              "f1": 0.9194805194805195,
+              "precision": 0.9833333333333333,
+              "recall": 0.8634146341463415
+            }
+          }
+        },
+        "healthy_as_misalignment": 90,
+        "changes_from_v6": {
+          "bearing_rescued": 0,
+          "bearing_new_misses": 2,
+          "false_alarms_added": 0,
+          "false_alarms_removed": 1,
+          "healthy_false_alarms_added": 0
+        }
+      }
+    },
+    "calibration": {
+      "fit_rows": 12800,
+      "calibration_rows": 956,
+      "calibration_scope": "motor_base",
+      "bearing_prior": 0.1903765690376569
+    }
+  },
+  "compressor_within_type_top_20pct": {
+    "held_rows": 803,
+    "training_rows": 19197,
+    "models": {
+      "v6_045": {
+        "macro_f1": 0.9576049781434379,
+        "per_label_f1": {
+          "healthy": 0.9393939393939394,
+          "imbalance": 0.9534883720930233,
+          "misalignment": 0.9508196721311475,
+          "bearing_fault": 0.9571984435797666,
+          "looseness": 0.9871244635193133
+        },
+        "bearing": {
+          "rows": 803,
+          "bearing_support": 132,
+          "predicted_bearing": 125,
+          "true_positives": 123,
+          "false_negatives": 9,
+          "false_positives": 2,
+          "bearing_to_healthy": 8,
+          "healthy_to_bearing": 1,
+          "healthy_bearing_pair_errors": 9,
+          "f1": 0.9571984435797666,
+          "precision": 0.984,
+          "recall": 0.9318181818181818,
+          "by_mount": {
+            "bearing_housing": {
+              "rows": 572,
+              "bearing_support": 86,
+              "predicted_bearing": 86,
+              "true_positives": 84,
+              "false_negatives": 2,
+              "false_positives": 2,
+              "bearing_to_healthy": 2,
+              "healthy_to_bearing": 1,
+              "healthy_bearing_pair_errors": 3,
+              "f1": 0.9767441860465116,
+              "precision": 0.9767441860465116,
+              "recall": 0.9767441860465116
+            },
+            "motor_base": {
+              "rows": 231,
+              "bearing_support": 46,
+              "predicted_bearing": 39,
+              "true_positives": 39,
+              "false_negatives": 7,
+              "false_positives": 0,
+              "bearing_to_healthy": 6,
+              "healthy_to_bearing": 0,
+              "healthy_bearing_pair_errors": 6,
+              "f1": 0.9176470588235294,
+              "precision": 1.0,
+              "recall": 0.8478260869565217
+            }
+          }
+        },
+        "healthy_as_misalignment": 2,
+        "changes_from_v6": {
+          "bearing_rescued": 0,
+          "bearing_new_misses": 0,
+          "false_alarms_added": 0,
+          "false_alarms_removed": 0,
+          "healthy_false_alarms_added": 0
+        }
+      },
+      "continuous_physical_50": {
+        "macro_f1": 0.9576049781434379,
+        "per_label_f1": {
+          "healthy": 0.9393939393939394,
+          "imbalance": 0.9534883720930233,
+          "misalignment": 0.9508196721311475,
+          "bearing_fault": 0.9571984435797666,
+          "looseness": 0.9871244635193133
+        },
+        "bearing": {
+          "rows": 803,
+          "bearing_support": 132,
+          "predicted_bearing": 125,
+          "true_positives": 123,
+          "false_negatives": 9,
+          "false_positives": 2,
+          "bearing_to_healthy": 8,
+          "healthy_to_bearing": 1,
+          "healthy_bearing_pair_errors": 9,
+          "f1": 0.9571984435797666,
+          "precision": 0.984,
+          "recall": 0.9318181818181818,
+          "by_mount": {
+            "bearing_housing": {
+              "rows": 572,
+              "bearing_support": 86,
+              "predicted_bearing": 86,
+              "true_positives": 84,
+              "false_negatives": 2,
+              "false_positives": 2,
+              "bearing_to_healthy": 2,
+              "healthy_to_bearing": 1,
+              "healthy_bearing_pair_errors": 3,
+              "f1": 0.9767441860465116,
+              "precision": 0.9767441860465116,
+              "recall": 0.9767441860465116
+            },
+            "motor_base": {
+              "rows": 231,
+              "bearing_support": 46,
+              "predicted_bearing": 39,
+              "true_positives": 39,
+              "false_negatives": 7,
+              "false_positives": 0,
+              "bearing_to_healthy": 6,
+              "healthy_to_bearing": 0,
+              "healthy_bearing_pair_errors": 6,
+              "f1": 0.9176470588235294,
+              "precision": 1.0,
+              "recall": 0.8478260869565217
+            }
+          }
+        },
+        "healthy_as_misalignment": 2,
+        "changes_from_v6": {
+          "bearing_rescued": 0,
+          "bearing_new_misses": 0,
+          "false_alarms_added": 0,
+          "false_alarms_removed": 0,
+          "healthy_false_alarms_added": 0
+        }
+      },
+      "continuous_physical_75": {
+        "macro_f1": 0.9576049781434379,
+        "per_label_f1": {
+          "healthy": 0.9393939393939394,
+          "imbalance": 0.9534883720930233,
+          "misalignment": 0.9508196721311475,
+          "bearing_fault": 0.9571984435797666,
+          "looseness": 0.9871244635193133
+        },
+        "bearing": {
+          "rows": 803,
+          "bearing_support": 132,
+          "predicted_bearing": 125,
+          "true_positives": 123,
+          "false_negatives": 9,
+          "false_positives": 2,
+          "bearing_to_healthy": 8,
+          "healthy_to_bearing": 1,
+          "healthy_bearing_pair_errors": 9,
+          "f1": 0.9571984435797666,
+          "precision": 0.984,
+          "recall": 0.9318181818181818,
+          "by_mount": {
+            "bearing_housing": {
+              "rows": 572,
+              "bearing_support": 86,
+              "predicted_bearing": 86,
+              "true_positives": 84,
+              "false_negatives": 2,
+              "false_positives": 2,
+              "bearing_to_healthy": 2,
+              "healthy_to_bearing": 1,
+              "healthy_bearing_pair_errors": 3,
+              "f1": 0.9767441860465116,
+              "precision": 0.9767441860465116,
+              "recall": 0.9767441860465116
+            },
+            "motor_base": {
+              "rows": 231,
+              "bearing_support": 46,
+              "predicted_bearing": 39,
+              "true_positives": 39,
+              "false_negatives": 7,
+              "false_positives": 0,
+              "bearing_to_healthy": 6,
+              "healthy_to_bearing": 0,
+              "healthy_bearing_pair_errors": 6,
+              "f1": 0.9176470588235294,
+              "precision": 1.0,
+              "recall": 0.8478260869565217
+            }
+          }
+        },
+        "healthy_as_misalignment": 2,
+        "changes_from_v6": {
+          "bearing_rescued": 0,
+          "bearing_new_misses": 0,
+          "false_alarms_added": 0,
+          "false_alarms_removed": 0,
+          "healthy_false_alarms_added": 0
+        }
+      },
+      "continuous_transient_50": {
+        "macro_f1": 0.9576049781434379,
+        "per_label_f1": {
+          "healthy": 0.9393939393939394,
+          "imbalance": 0.9534883720930233,
+          "misalignment": 0.9508196721311475,
+          "bearing_fault": 0.9571984435797666,
+          "looseness": 0.9871244635193133
+        },
+        "bearing": {
+          "rows": 803,
+          "bearing_support": 132,
+          "predicted_bearing": 125,
+          "true_positives": 123,
+          "false_negatives": 9,
+          "false_positives": 2,
+          "bearing_to_healthy": 8,
+          "healthy_to_bearing": 1,
+          "healthy_bearing_pair_errors": 9,
+          "f1": 0.9571984435797666,
+          "precision": 0.984,
+          "recall": 0.9318181818181818,
+          "by_mount": {
+            "bearing_housing": {
+              "rows": 572,
+              "bearing_support": 86,
+              "predicted_bearing": 86,
+              "true_positives": 84,
+              "false_negatives": 2,
+              "false_positives": 2,
+              "bearing_to_healthy": 2,
+              "healthy_to_bearing": 1,
+              "healthy_bearing_pair_errors": 3,
+              "f1": 0.9767441860465116,
+              "precision": 0.9767441860465116,
+              "recall": 0.9767441860465116
+            },
+            "motor_base": {
+              "rows": 231,
+              "bearing_support": 46,
+              "predicted_bearing": 39,
+              "true_positives": 39,
+              "false_negatives": 7,
+              "false_positives": 0,
+              "bearing_to_healthy": 6,
+              "healthy_to_bearing": 0,
+              "healthy_bearing_pair_errors": 6,
+              "f1": 0.9176470588235294,
+              "precision": 1.0,
+              "recall": 0.8478260869565217
+            }
+          }
+        },
+        "healthy_as_misalignment": 2,
+        "changes_from_v6": {
+          "bearing_rescued": 0,
+          "bearing_new_misses": 0,
+          "false_alarms_added": 0,
+          "false_alarms_removed": 0,
+          "healthy_false_alarms_added": 0
+        }
+      },
+      "continuous_transient_75": {
+        "macro_f1": 0.9576049781434379,
+        "per_label_f1": {
+          "healthy": 0.9393939393939394,
+          "imbalance": 0.9534883720930233,
+          "misalignment": 0.9508196721311475,
+          "bearing_fault": 0.9571984435797666,
+          "looseness": 0.9871244635193133
+        },
+        "bearing": {
+          "rows": 803,
+          "bearing_support": 132,
+          "predicted_bearing": 125,
+          "true_positives": 123,
+          "false_negatives": 9,
+          "false_positives": 2,
+          "bearing_to_healthy": 8,
+          "healthy_to_bearing": 1,
+          "healthy_bearing_pair_errors": 9,
+          "f1": 0.9571984435797666,
+          "precision": 0.984,
+          "recall": 0.9318181818181818,
+          "by_mount": {
+            "bearing_housing": {
+              "rows": 572,
+              "bearing_support": 86,
+              "predicted_bearing": 86,
+              "true_positives": 84,
+              "false_negatives": 2,
+              "false_positives": 2,
+              "bearing_to_healthy": 2,
+              "healthy_to_bearing": 1,
+              "healthy_bearing_pair_errors": 3,
+              "f1": 0.9767441860465116,
+              "precision": 0.9767441860465116,
+              "recall": 0.9767441860465116
+            },
+            "motor_base": {
+              "rows": 231,
+              "bearing_support": 46,
+              "predicted_bearing": 39,
+              "true_positives": 39,
+              "false_negatives": 7,
+              "false_positives": 0,
+              "bearing_to_healthy": 6,
+              "healthy_to_bearing": 0,
+              "healthy_bearing_pair_errors": 6,
+              "f1": 0.9176470588235294,
+              "precision": 1.0,
+              "recall": 0.8478260869565217
+            }
+          }
+        },
+        "healthy_as_misalignment": 2,
+        "changes_from_v6": {
+          "bearing_rescued": 0,
+          "bearing_new_misses": 0,
+          "false_alarms_added": 0,
+          "false_alarms_removed": 0,
+          "healthy_false_alarms_added": 0
+        }
+      }
+    },
+    "calibration": {
+      "fit_rows": 15357,
+      "calibration_rows": 1149,
+      "calibration_scope": "motor_base",
+      "bearing_prior": 0.18624891209747607
+    }
+  }
+}

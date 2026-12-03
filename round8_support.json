@@ -1,0 +1,28 @@
+{
+  "training_rows": 20000,
+  "unavailable_high_band": 2484,
+  "available_high_band": 17516,
+  "upper_band_rows_by_supported_geometries": {
+    "0": 2484,
+    "1": 3335,
+    "2": 2409,
+    "3": 11772
+  },
+  "unavailable_by_type": {
+    "compressor": 1975,
+    "pump": 509
+  },
+  "unavailable_by_mount": {
+    "bearing_housing": 1757,
+    "motor_base": 727
+  },
+  "unavailable_by_label": {
+    "healthy": 723,
+    "imbalance": 485,
+    "bearing_fault": 460,
+    "misalignment": 433,
+    "looseness": 383
+  },
+  "variant": "Require at least eight usable sideband pairs per trial and two usable control windows for contrast.",
+  "scoring": "Masked measurements are NaN; support counts are diagnostic, not included as numeric model inputs."
+}

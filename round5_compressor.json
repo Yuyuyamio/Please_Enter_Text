@@ -1,0 +1,78 @@
+{
+  "noncompressor_rpm_max": 2988,
+  "compressor_overlap_rpm_min": 2882,
+  "matched_pump_compressor_row_pairs": 116,
+  "matched_labels": {
+    "healthy": 44,
+    "bearing_fault": 19,
+    "imbalance": 24,
+    "looseness": 12,
+    "misalignment": 17
+  },
+  "matched_controls": [
+    "training row count",
+    "exact RPM",
+    "label",
+    "sensor mount"
+  ],
+  "leave_compressor_out": {
+    "all": {
+      "samples": 4000,
+      "healthy_support": 1174,
+      "macro_f1": 0.9352735539325184,
+      "healthy_f1": 0.8957464553794829,
+      "healthy_as_misalignment": 89
+    },
+    "within_range": {
+      "samples": 518,
+      "healthy_support": 161,
+      "macro_f1": 0.9377042655064383,
+      "healthy_f1": 0.9009009009009009,
+      "healthy_as_misalignment": 8
+    },
+    "exact_rpm": {
+      "samples": 434,
+      "healthy_support": 137,
+      "macro_f1": 0.9321830347508702,
+      "healthy_f1": 0.8975265017667845,
+      "healthy_as_misalignment": 8
+    },
+    "within_range_no_exact_rpm": {
+      "samples": 84,
+      "healthy_support": 24,
+      "macro_f1": 0.9568298887122417,
+      "healthy_f1": 0.92,
+      "healthy_as_misalignment": 0
+    },
+    "above_training_max": {
+      "samples": 3482,
+      "healthy_support": 1013,
+      "macro_f1": 0.934967961890246,
+      "healthy_f1": 0.8949152542372881,
+      "healthy_as_misalignment": 81
+    }
+  },
+  "fixed_high_rpm_group": {
+    "train_without_compressor": {
+      "samples": 3482,
+      "healthy_support": 1013,
+      "macro_f1": 0.934967961890246,
+      "healthy_f1": 0.8949152542372881,
+      "healthy_as_misalignment": 81
+    },
+    "train_with_equal_size_matched_swap": {
+      "samples": 3482,
+      "healthy_support": 1013,
+      "macro_f1": 0.9354904705241012,
+      "healthy_f1": 0.896484375,
+      "healthy_as_misalignment": 75
+    },
+    "train_with_all_in_range_compressors_added": {
+      "samples": 3482,
+      "healthy_support": 1013,
+      "macro_f1": 0.9498583152917071,
+      "healthy_f1": 0.9207729468599034,
+      "healthy_as_misalignment": 42
+    }
+  }
+}

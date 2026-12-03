@@ -1,0 +1,506 @@
+{
+  "selected": "v3_both",
+  "development_challenger": "weak_features",
+  "submission": "submission_round1_v3.csv",
+  "notes": {
+    "selection": "Promote if the best development challenger beats v3 on both split means and reduces motor-base misses during confirmation.",
+    "scores": "OOF classifier scores are not calibrated probabilities; labels are unchanged.",
+    "compressor": "Matched swap controls training size, exact RPM, label and mount. Other type-correlated conditions can differ."
+  },
+  "development": {
+    "seed": 2026,
+    "models": {
+      "v3_both": {
+        "fold_macro_f1": [
+          0.9644045883819506,
+          0.9661256081242072,
+          0.9681683276313038,
+          0.9677100505977256,
+          0.9677334051149004
+        ],
+        "mean_macro_f1": 0.9668283959700176,
+        "gain_vs_v3": 0.0,
+        "folds_above_v3": 0,
+        "bearing": {
+          "rows": 20000,
+          "bearing_support": 3675,
+          "predicted_bearing": 3524,
+          "true_positives": 3476,
+          "false_negatives": 199,
+          "false_positives": 48,
+          "bearing_to_healthy": 176,
+          "healthy_to_bearing": 32,
+          "healthy_bearing_pair_errors": 208,
+          "f1": 0.9656896791221002,
+          "precision": 0.9863791146424518,
+          "recall": 0.9458503401360544,
+          "by_mount": {
+            "bearing_housing": {
+              "rows": 14026,
+              "bearing_support": 2559,
+              "predicted_bearing": 2503,
+              "true_positives": 2482,
+              "false_negatives": 77,
+              "false_positives": 21,
+              "bearing_to_healthy": 59,
+              "healthy_to_bearing": 13,
+              "healthy_bearing_pair_errors": 72,
+              "f1": 0.9806400632161201,
+              "precision": 0.9916100679184978,
+              "recall": 0.9699101211410708
+            },
+            "motor_base": {
+              "rows": 5974,
+              "bearing_support": 1116,
+              "predicted_bearing": 1021,
+              "true_positives": 994,
+              "false_negatives": 122,
+              "false_positives": 27,
+              "bearing_to_healthy": 117,
+              "healthy_to_bearing": 19,
+              "healthy_bearing_pair_errors": 136,
+              "f1": 0.930276087973795,
+              "precision": 0.9735553379040157,
+              "recall": 0.8906810035842294
+            }
+          }
+        }
+      },
+      "weak_features": {
+        "fold_macro_f1": [
+          0.964628303119419,
+          0.9661235884106032,
+          0.9679437797632172,
+          0.9674865956788471,
+          0.9679570669447604
+        ],
+        "mean_macro_f1": 0.9668278667833693,
+        "gain_vs_v3": -5.291866481460517e-07,
+        "folds_above_v3": 2,
+        "bearing": {
+          "rows": 20000,
+          "bearing_support": 3675,
+          "predicted_bearing": 3520,
+          "true_positives": 3474,
+          "false_negatives": 201,
+          "false_positives": 46,
+          "bearing_to_healthy": 178,
+          "healthy_to_bearing": 30,
+          "healthy_bearing_pair_errors": 208,
+          "f1": 0.9656706045865184,
+          "precision": 0.9869318181818182,
+          "recall": 0.9453061224489796,
+          "by_mount": {
+            "bearing_housing": {
+              "rows": 14026,
+              "bearing_support": 2559,
+              "predicted_bearing": 2505,
+              "true_positives": 2484,
+              "false_negatives": 75,
+              "false_positives": 21,
+              "bearing_to_healthy": 57,
+              "healthy_to_bearing": 13,
+              "healthy_bearing_pair_errors": 70,
+              "f1": 0.981042654028436,
+              "precision": 0.9916167664670659,
+              "recall": 0.9706916764361079
+            },
+            "motor_base": {
+              "rows": 5974,
+              "bearing_support": 1116,
+              "predicted_bearing": 1015,
+              "true_positives": 990,
+              "false_negatives": 126,
+              "false_positives": 25,
+              "bearing_to_healthy": 121,
+              "healthy_to_bearing": 17,
+              "healthy_bearing_pair_errors": 138,
+              "f1": 0.9291412482402628,
+              "precision": 0.9753694581280788,
+              "recall": 0.8870967741935484
+            }
+          }
+        }
+      },
+      "weak_rescue": {
+        "fold_macro_f1": [
+          0.964628303119419,
+          0.9661235884106032,
+          0.9679437797632172,
+          0.9674865956788471,
+          0.9679570669447604
+        ],
+        "mean_macro_f1": 0.9668278667833693,
+        "gain_vs_v3": -5.291866481460517e-07,
+        "folds_above_v3": 2,
+        "bearing": {
+          "rows": 20000,
+          "bearing_support": 3675,
+          "predicted_bearing": 3520,
+          "true_positives": 3474,
+          "false_negatives": 201,
+          "false_positives": 46,
+          "bearing_to_healthy": 178,
+          "healthy_to_bearing": 30,
+          "healthy_bearing_pair_errors": 208,
+          "f1": 0.9656706045865184,
+          "precision": 0.9869318181818182,
+          "recall": 0.9453061224489796,
+          "by_mount": {
+            "bearing_housing": {
+              "rows": 14026,
+              "bearing_support": 2559,
+              "predicted_bearing": 2505,
+              "true_positives": 2484,
+              "false_negatives": 75,
+              "false_positives": 21,
+              "bearing_to_healthy": 57,
+              "healthy_to_bearing": 13,
+              "healthy_bearing_pair_errors": 70,
+              "f1": 0.981042654028436,
+              "precision": 0.9916167664670659,
+              "recall": 0.9706916764361079
+            },
+            "motor_base": {
+              "rows": 5974,
+              "bearing_support": 1116,
+              "predicted_bearing": 1015,
+              "true_positives": 990,
+              "false_negatives": 126,
+              "false_positives": 25,
+              "bearing_to_healthy": 121,
+              "healthy_to_bearing": 17,
+              "healthy_bearing_pair_errors": 138,
+              "f1": 0.9291412482402628,
+              "precision": 0.9753694581280788,
+              "recall": 0.8870967741935484
+            }
+          }
+        }
+      }
+    },
+    "bearing_route": {
+      "motor_base": {
+        "bearing_support": 1116,
+        "v3_misses_by_stage": {
+          "bearing_below_top_two": 16,
+          "top_two_without_healthy": 3,
+          "route_flipped_correct_base": 0,
+          "specialist_favors_healthy": 98,
+          "specialist_favors_bearing_blend_favors_healthy": 5
+        },
+        "missed_as_healthy": 117,
+        "counterfactual_original_off_route_rescues": 0,
+        "candidate_misses": {
+          "v3_both": 122,
+          "weak_features": 126,
+          "weak_rescue": 126
+        }
+      },
+      "weakest_quartile": {
+        "bearing_support": 279,
+        "v3_misses_by_stage": {
+          "bearing_below_top_two": 16,
+          "top_two_without_healthy": 3,
+          "route_flipped_correct_base": 0,
+          "specialist_favors_healthy": 96,
+          "specialist_favors_bearing_blend_favors_healthy": 5
+        },
+        "missed_as_healthy": 115,
+        "counterfactual_original_off_route_rescues": 0,
+        "candidate_misses": {
+          "v3_both": 120,
+          "weak_features": 124,
+          "weak_rescue": 124
+        }
+      }
+    }
+  },
+  "confirmation": {
+    "seed": 2037,
+    "models": {
+      "v3_both": {
+        "fold_macro_f1": [
+          0.9657900700931796,
+          0.9657559204571099,
+          0.968574299498662,
+          0.9667226713376209,
+          0.9698800054371896
+        ],
+        "mean_macro_f1": 0.9673445933647524,
+        "gain_vs_v3": 0.0,
+        "folds_above_v3": 0,
+        "bearing": {
+          "rows": 20000,
+          "bearing_support": 3675,
+          "predicted_bearing": 3523,
+          "true_positives": 3479,
+          "false_negatives": 196,
+          "false_positives": 44,
+          "bearing_to_healthy": 172,
+          "healthy_to_bearing": 28,
+          "healthy_bearing_pair_errors": 200,
+          "f1": 0.9666574048346763,
+          "precision": 0.9875106443372126,
+          "recall": 0.9466666666666667,
+          "by_mount": {
+            "bearing_housing": {
+              "rows": 14026,
+              "bearing_support": 2559,
+              "predicted_bearing": 2504,
+              "true_positives": 2483,
+              "false_negatives": 76,
+              "false_positives": 21,
+              "bearing_to_healthy": 58,
+              "healthy_to_bearing": 13,
+              "healthy_bearing_pair_errors": 71,
+              "f1": 0.9808413983804068,
+              "precision": 0.9916134185303515,
+              "recall": 0.9703008987885893
+            },
+            "motor_base": {
+              "rows": 5974,
+              "bearing_support": 1116,
+              "predicted_bearing": 1019,
+              "true_positives": 996,
+              "false_negatives": 120,
+              "false_positives": 23,
+              "bearing_to_healthy": 114,
+              "healthy_to_bearing": 15,
+              "healthy_bearing_pair_errors": 129,
+              "f1": 0.9330210772833724,
+              "precision": 0.9774288518155054,
+              "recall": 0.8924731182795699
+            }
+          }
+        }
+      },
+      "weak_features": {
+        "fold_macro_f1": [
+          0.9653461619990681,
+          0.9655322457863695,
+          0.9687942401574867,
+          0.9667226713376209,
+          0.9696560108920809
+        ],
+        "mean_macro_f1": 0.9672102660345253,
+        "gain_vs_v3": -0.0001343273302271797,
+        "folds_above_v3": 1,
+        "bearing": {
+          "rows": 20000,
+          "bearing_support": 3675,
+          "predicted_bearing": 3518,
+          "true_positives": 3475,
+          "false_negatives": 200,
+          "false_positives": 43,
+          "bearing_to_healthy": 176,
+          "healthy_to_bearing": 27,
+          "healthy_bearing_pair_errors": 203,
+          "f1": 0.9662171555679132,
+          "precision": 0.9877771461057419,
+          "recall": 0.9455782312925171,
+          "by_mount": {
+            "bearing_housing": {
+              "rows": 14026,
+              "bearing_support": 2559,
+              "predicted_bearing": 2504,
+              "true_positives": 2482,
+              "false_negatives": 77,
+              "false_positives": 22,
+              "bearing_to_healthy": 59,
+              "healthy_to_bearing": 14,
+              "healthy_bearing_pair_errors": 73,
+              "f1": 0.9804463756666009,
+              "precision": 0.9912140575079872,
+              "recall": 0.9699101211410708
+            },
+            "motor_base": {
+              "rows": 5974,
+              "bearing_support": 1116,
+              "predicted_bearing": 1014,
+              "true_positives": 993,
+              "false_negatives": 123,
+              "false_positives": 21,
+              "bearing_to_healthy": 117,
+              "healthy_to_bearing": 13,
+              "healthy_bearing_pair_errors": 130,
+              "f1": 0.9323943661971831,
+              "precision": 0.9792899408284024,
+              "recall": 0.8897849462365591
+            }
+          }
+        }
+      },
+      "weak_rescue": {
+        "fold_macro_f1": [
+          0.9653461619990681,
+          0.9655322457863695,
+          0.9687942401574867,
+          0.9667226713376209,
+          0.9696560108920809
+        ],
+        "mean_macro_f1": 0.9672102660345253,
+        "gain_vs_v3": -0.0001343273302271797,
+        "folds_above_v3": 1,
+        "bearing": {
+          "rows": 20000,
+          "bearing_support": 3675,
+          "predicted_bearing": 3518,
+          "true_positives": 3475,
+          "false_negatives": 200,
+          "false_positives": 43,
+          "bearing_to_healthy": 176,
+          "healthy_to_bearing": 27,
+          "healthy_bearing_pair_errors": 203,
+          "f1": 0.9662171555679132,
+          "precision": 0.9877771461057419,
+          "recall": 0.9455782312925171,
+          "by_mount": {
+            "bearing_housing": {
+              "rows": 14026,
+              "bearing_support": 2559,
+              "predicted_bearing": 2504,
+              "true_positives": 2482,
+              "false_negatives": 77,
+              "false_positives": 22,
+              "bearing_to_healthy": 59,
+              "healthy_to_bearing": 14,
+              "healthy_bearing_pair_errors": 73,
+              "f1": 0.9804463756666009,
+              "precision": 0.9912140575079872,
+              "recall": 0.9699101211410708
+            },
+            "motor_base": {
+              "rows": 5974,
+              "bearing_support": 1116,
+              "predicted_bearing": 1014,
+              "true_positives": 993,
+              "false_negatives": 123,
+              "false_positives": 21,
+              "bearing_to_healthy": 117,
+              "healthy_to_bearing": 13,
+              "healthy_bearing_pair_errors": 130,
+              "f1": 0.9323943661971831,
+              "precision": 0.9792899408284024,
+              "recall": 0.8897849462365591
+            }
+          }
+        }
+      }
+    },
+    "bearing_route": {
+      "motor_base": {
+        "bearing_support": 1116,
+        "v3_misses_by_stage": {
+          "bearing_below_top_two": 15,
+          "top_two_without_healthy": 3,
+          "route_flipped_correct_base": 1,
+          "specialist_favors_healthy": 94,
+          "specialist_favors_bearing_blend_favors_healthy": 7
+        },
+        "missed_as_healthy": 114,
+        "counterfactual_original_off_route_rescues": 0,
+        "candidate_misses": {
+          "v3_both": 120,
+          "weak_features": 123,
+          "weak_rescue": 123
+        }
+      },
+      "weakest_quartile": {
+        "bearing_support": 279,
+        "v3_misses_by_stage": {
+          "bearing_below_top_two": 15,
+          "top_two_without_healthy": 3,
+          "route_flipped_correct_base": 1,
+          "specialist_favors_healthy": 92,
+          "specialist_favors_bearing_blend_favors_healthy": 7
+        },
+        "missed_as_healthy": 112,
+        "counterfactual_original_off_route_rescues": 0,
+        "candidate_misses": {
+          "v3_both": 118,
+          "weak_features": 121,
+          "weak_rescue": 121
+        }
+      }
+    }
+  },
+  "compressor": {
+    "noncompressor_rpm_max": 2988,
+    "compressor_overlap_rpm_min": 2882,
+    "matched_pump_compressor_row_pairs": 116,
+    "matched_labels": {
+      "healthy": 44,
+      "bearing_fault": 19,
+      "imbalance": 24,
+      "looseness": 12,
+      "misalignment": 17
+    },
+    "matched_controls": [
+      "training row count",
+      "exact RPM",
+      "label",
+      "sensor mount"
+    ],
+    "leave_compressor_out": {
+      "all": {
+        "samples": 4000,
+        "healthy_support": 1174,
+        "macro_f1": 0.9352735539325184,
+        "healthy_f1": 0.8957464553794829,
+        "healthy_as_misalignment": 89
+      },
+      "within_range": {
+        "samples": 518,
+        "healthy_support": 161,
+        "macro_f1": 0.9377042655064383,
+        "healthy_f1": 0.9009009009009009,
+        "healthy_as_misalignment": 8
+      },
+      "exact_rpm": {
+        "samples": 434,
+        "healthy_support": 137,
+        "macro_f1": 0.9321830347508702,
+        "healthy_f1": 0.8975265017667845,
+        "healthy_as_misalignment": 8
+      },
+      "within_range_no_exact_rpm": {
+        "samples": 84,
+        "healthy_support": 24,
+        "macro_f1": 0.9568298887122417,
+        "healthy_f1": 0.92,
+        "healthy_as_misalignment": 0
+      },
+      "above_training_max": {
+        "samples": 3482,
+        "healthy_support": 1013,
+        "macro_f1": 0.934967961890246,
+        "healthy_f1": 0.8949152542372881,
+        "healthy_as_misalignment": 81
+      }
+    },
+    "fixed_high_rpm_group": {
+      "train_without_compressor": {
+        "samples": 3482,
+        "healthy_support": 1013,
+        "macro_f1": 0.934967961890246,
+        "healthy_f1": 0.8949152542372881,
+        "healthy_as_misalignment": 81
+      },
+      "train_with_equal_size_matched_swap": {
+        "samples": 3482,
+        "healthy_support": 1013,
+        "macro_f1": 0.9354904705241012,
+        "healthy_f1": 0.896484375,
+        "healthy_as_misalignment": 75
+      },
+      "train_with_all_in_range_compressors_added": {
+        "samples": 3482,
+        "healthy_support": 1013,
+        "macro_f1": 0.9498583152917071,
+        "healthy_f1": 0.9207729468599034,
+        "healthy_as_misalignment": 42
+      }
+    }
+  }
+}

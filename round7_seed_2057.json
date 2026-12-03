@@ -1,0 +1,135 @@
+{
+  "seed": 2057,
+  "models": {
+    "v6_045": {
+      "fold_macro_f1": [
+        0.9655209426408711,
+        0.9691852001561658,
+        0.9682788976490002,
+        0.9693579852366341,
+        0.9644604117023059
+      ],
+      "mean_macro_f1": 0.9673606874769953,
+      "fold_wins": 0,
+      "bearing": {
+        "rows": 20000,
+        "bearing_support": 3675,
+        "predicted_bearing": 3529,
+        "true_positives": 3481,
+        "false_negatives": 194,
+        "false_positives": 48,
+        "bearing_to_healthy": 171,
+        "healthy_to_bearing": 32,
+        "healthy_bearing_pair_errors": 203,
+        "f1": 0.9664075513603554,
+        "precision": 0.9863984131482006,
+        "recall": 0.9472108843537415,
+        "by_mount": {
+          "bearing_housing": {
+            "rows": 14026,
+            "bearing_support": 2559,
+            "predicted_bearing": 2506,
+            "true_positives": 2485,
+            "false_negatives": 74,
+            "false_positives": 21,
+            "bearing_to_healthy": 56,
+            "healthy_to_bearing": 13,
+            "healthy_bearing_pair_errors": 69,
+            "f1": 0.981243830207305,
+            "precision": 0.9916201117318436,
+            "recall": 0.9710824540836264
+          },
+          "motor_base": {
+            "rows": 5974,
+            "bearing_support": 1116,
+            "predicted_bearing": 1023,
+            "true_positives": 996,
+            "false_negatives": 120,
+            "false_positives": 27,
+            "bearing_to_healthy": 115,
+            "healthy_to_bearing": 19,
+            "healthy_bearing_pair_errors": 134,
+            "f1": 0.9312762973352033,
+            "precision": 0.9736070381231672,
+            "recall": 0.8924731182795699
+          }
+        }
+      },
+      "weak_motor_base_support": 279,
+      "weak_motor_base_misses": 118,
+      "gain_vs_v6": 0.0,
+      "changes_from_v6": {
+        "bearing_rescued": 0,
+        "bearing_new_misses": 0,
+        "false_alarms_added": 0,
+        "false_alarms_removed": 0,
+        "healthy_false_alarms_added": 0
+      }
+    },
+    "cyclic_carriers": {
+      "fold_macro_f1": [
+        0.9657425975096317,
+        0.9691852001561658,
+        0.9680566246668659,
+        0.9693579852366341,
+        0.9644604117023059
+      ],
+      "mean_macro_f1": 0.9673605638543208,
+      "fold_wins": 1,
+      "bearing": {
+        "rows": 20000,
+        "bearing_support": 3675,
+        "predicted_bearing": 3529,
+        "true_positives": 3481,
+        "false_negatives": 194,
+        "false_positives": 48,
+        "bearing_to_healthy": 171,
+        "healthy_to_bearing": 32,
+        "healthy_bearing_pair_errors": 203,
+        "f1": 0.9664075513603554,
+        "precision": 0.9863984131482006,
+        "recall": 0.9472108843537415,
+        "by_mount": {
+          "bearing_housing": {
+            "rows": 14026,
+            "bearing_support": 2559,
+            "predicted_bearing": 2506,
+            "true_positives": 2485,
+            "false_negatives": 74,
+            "false_positives": 21,
+            "bearing_to_healthy": 56,
+            "healthy_to_bearing": 13,
+            "healthy_bearing_pair_errors": 69,
+            "f1": 0.981243830207305,
+            "precision": 0.9916201117318436,
+            "recall": 0.9710824540836264
+          },
+          "motor_base": {
+            "rows": 5974,
+            "bearing_support": 1116,
+            "predicted_bearing": 1023,
+            "true_positives": 996,
+            "false_negatives": 120,
+            "false_positives": 27,
+            "bearing_to_healthy": 115,
+            "healthy_to_bearing": 19,
+            "healthy_bearing_pair_errors": 134,
+            "f1": 0.9312762973352033,
+            "precision": 0.9736070381231672,
+            "recall": 0.8924731182795699
+          }
+        }
+      },
+      "weak_motor_base_support": 279,
+      "weak_motor_base_misses": 118,
+      "gain_vs_v6": -1.236226747414193e-07,
+      "changes_from_v6": {
+        "bearing_rescued": 0,
+        "bearing_new_misses": 0,
+        "false_alarms_added": 1,
+        "false_alarms_removed": 1,
+        "healthy_false_alarms_added": 1
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "reference": "Historical confirmation OOF replay with v6 cutoff.",
+  "weak_missed": 115,
+  "weak_detected": 164,
+  "matched_healthy": 115,
+  "median_match_rpm_gap": 32.0,
+  "median_match_load_percentage_points": 3.0,
+  "carrier_bands": {
+    "cyc_180_380_contrast": {
+      "missed_median": 0.17145226895809174,
+      "detected_weak_median": 0.19300788640975952,
+      "matched_healthy_median": 0.16434654593467712,
+      "matched_miss_wins": 64,
+      "non_tied_pairs": 115,
+      "paired_sign_p_bonferroni": 1.0,
+      "missed_above_healthy_p95": 5,
+      "matched_healthy_above_healthy_p95": 5
+    },
+    "cyc_380_550_contrast": {
+      "missed_median": 0.1945640742778778,
+      "detected_weak_median": 0.24796321988105774,
+      "matched_healthy_median": 0.22096887230873108,
+      "matched_miss_wins": 48,
+      "non_tied_pairs": 115,
+      "paired_sign_p_bonferroni": 0.4640796049109475,
+      "missed_above_healthy_p95": 6,
+      "matched_healthy_above_healthy_p95": 6
+    },
+    "cyc_550_730_contrast": {
+      "missed_median": 0.17025524377822876,
+      "detected_weak_median": 0.3083474934101105,
+      "matched_healthy_median": 0.17955847084522247,
+      "matched_miss_wins": 57,
+      "non_tied_pairs": 115,
+      "paired_sign_p_bonferroni": 1.0,
+      "missed_above_healthy_p95": 7,
+      "matched_healthy_above_healthy_p95": 5
+    },
+    "cyc_730_900_contrast": {
+      "missed_median": 0.21782143414020538,
+      "detected_weak_median": 0.32418572902679443,
+      "matched_healthy_median": 0.20804740488529205,
+      "matched_miss_wins": 63,
+      "non_tied_pairs": 115,
+      "paired_sign_p_bonferroni": 1.0,
+      "missed_above_healthy_p95": 3,
+      "matched_healthy_above_healthy_p95": 4
+    },
+    "cyc_900_1024_contrast": {
+      "missed_median": 0.11358774453401566,
+      "detected_weak_median": 0.17543266713619232,
+      "matched_healthy_median": 0.11759433150291443,
+      "matched_miss_wins": 47,
+      "non_tied_pairs": 90,
+      "paired_sign_p_bonferroni": 1.0,
+      "missed_above_healthy_p95": 4,
+      "matched_healthy_above_healthy_p95": 6
+    }
+  },
+  "any_carrier_with_joint_healthy_p95": {
+    "missed": 7,
+    "detected_weak": 46,
+    "matched_healthy": 5
+  },
+  "threshold": "Separate by machine type. Estimate from recorded motor-base healthy rows outside each scored fold."
+}

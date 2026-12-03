@@ -1,0 +1,95 @@
+{
+  "rpm_band": [
+    2936,
+    2988
+  ],
+  "held_out_rows": 310,
+  "training_rows_each": 15908,
+  "held_label_counts": {
+    "healthy": 97,
+    "imbalance": 71,
+    "misalignment": 52,
+    "bearing_fault": 48,
+    "looseness": 42
+  },
+  "type_swaps_exact_rpm_label_mount": 72,
+  "target_rpm_pump_swaps": 92,
+  "rpm_swap_median_gap": 37.0,
+  "rpm_swap_max_gap": 54,
+  "cells": {
+    "neither": {
+      "macro_f1": 0.9494669613884252,
+      "healthy_f1": 0.916256157635468,
+      "healthy_as_misalignment": 3,
+      "training_max_rpm": 2935,
+      "training_compressors": 0,
+      "train_rows_with_target_rpm": 0,
+      "held_rows_with_exact_rpm_in_train": 0
+    },
+    "target_rpm_only": {
+      "macro_f1": 0.9494669613884252,
+      "healthy_f1": 0.916256157635468,
+      "healthy_as_misalignment": 3,
+      "training_max_rpm": 2988,
+      "training_compressors": 0,
+      "train_rows_with_target_rpm": 92,
+      "held_rows_with_exact_rpm_in_train": 228
+    },
+    "compressor_only": {
+      "macro_f1": 0.9463234281476772,
+      "healthy_f1": 0.916256157635468,
+      "healthy_as_misalignment": 3,
+      "training_max_rpm": 2935,
+      "training_compressors": 72,
+      "train_rows_with_target_rpm": 0,
+      "held_rows_with_exact_rpm_in_train": 0
+    },
+    "both": {
+      "macro_f1": 0.943165611149275,
+      "healthy_f1": 0.9117647058823529,
+      "healthy_as_misalignment": 3,
+      "training_max_rpm": 2988,
+      "training_compressors": 72,
+      "train_rows_with_target_rpm": 92,
+      "held_rows_with_exact_rpm_in_train": 228
+    }
+  },
+  "paired_effects": {
+    "type_effect_without_target_rpm": {
+      "macro_f1_delta": -0.0031435332407480088,
+      "paired_row_bootstrap_95pct": [
+        -0.013215538136868257,
+        0.0063194528436142355
+      ]
+    },
+    "type_effect_with_target_rpm": {
+      "macro_f1_delta": -0.0063013502391502385,
+      "paired_row_bootstrap_95pct": [
+        -0.015025496720577408,
+        0.0
+      ]
+    },
+    "rpm_effect_without_type": {
+      "macro_f1_delta": 0.0,
+      "paired_row_bootstrap_95pct": [
+        0.0,
+        0.0
+      ]
+    },
+    "rpm_effect_with_type": {
+      "macro_f1_delta": -0.0031578169984022297,
+      "paired_row_bootstrap_95pct": [
+        -0.012178329493324267,
+        0.0049528582823846696
+      ]
+    },
+    "interaction": {
+      "macro_f1_delta": -0.0031578169984022297,
+      "paired_row_bootstrap_95pct": [
+        -0.012178329493324267,
+        0.0049528582823846696
+      ]
+    }
+  },
+  "limits": "Bootstrap resamples held-out rows only. Effects apply within shared RPM support; other type-associated covariates can move."
+}

@@ -1,0 +1,272 @@
+{
+  "seed": 2057,
+  "reweighted_motor_base_positives_by_fold": [
+    224,
+    225,
+    223,
+    224,
+    222
+  ],
+  "models": {
+    "v3_both": {
+      "fold_macro_f1": [
+        0.9652938516032211,
+        0.9691852001561658,
+        0.9685005936570666,
+        0.9686898017623236,
+        0.9644604117023059
+      ],
+      "mean_macro_f1": 0.9672259717762166,
+      "gain_vs_v3": 0.0,
+      "fold_wins": 0,
+      "bearing": {
+        "rows": 20000,
+        "bearing_support": 3675,
+        "predicted_bearing": 3520,
+        "true_positives": 3475,
+        "false_negatives": 200,
+        "false_positives": 45,
+        "bearing_to_healthy": 177,
+        "healthy_to_bearing": 29,
+        "healthy_bearing_pair_errors": 206,
+        "f1": 0.965948575399583,
+        "precision": 0.9872159090909091,
+        "recall": 0.9455782312925171,
+        "by_mount": {
+          "bearing_housing": {
+            "rows": 14026,
+            "bearing_support": 2559,
+            "predicted_bearing": 2506,
+            "true_positives": 2485,
+            "false_negatives": 74,
+            "false_positives": 21,
+            "bearing_to_healthy": 56,
+            "healthy_to_bearing": 13,
+            "healthy_bearing_pair_errors": 69,
+            "f1": 0.981243830207305,
+            "precision": 0.9916201117318436,
+            "recall": 0.9710824540836264
+          },
+          "motor_base": {
+            "rows": 5974,
+            "bearing_support": 1116,
+            "predicted_bearing": 1014,
+            "true_positives": 990,
+            "false_negatives": 126,
+            "false_positives": 24,
+            "bearing_to_healthy": 121,
+            "healthy_to_bearing": 16,
+            "healthy_bearing_pair_errors": 137,
+            "f1": 0.9295774647887324,
+            "precision": 0.9763313609467456,
+            "recall": 0.8870967741935484
+          }
+        }
+      },
+      "weak_motor_base_support": 279,
+      "weak_motor_base_misses": 124,
+      "changes_from_v3": {
+        "bearing_rescued": 0,
+        "bearing_new_misses": 0,
+        "false_alarms_added": 0,
+        "false_alarms_removed": 0,
+        "healthy_false_alarms_added": 0
+      }
+    },
+    "threshold_045": {
+      "fold_macro_f1": [
+        0.9655209426408711,
+        0.9691852001561658,
+        0.9682788976490002,
+        0.9693579852366341,
+        0.9644604117023059
+      ],
+      "mean_macro_f1": 0.9673606874769953,
+      "gain_vs_v3": 0.00013471570077880913,
+      "fold_wins": 2,
+      "bearing": {
+        "rows": 20000,
+        "bearing_support": 3675,
+        "predicted_bearing": 3529,
+        "true_positives": 3481,
+        "false_negatives": 194,
+        "false_positives": 48,
+        "bearing_to_healthy": 171,
+        "healthy_to_bearing": 32,
+        "healthy_bearing_pair_errors": 203,
+        "f1": 0.9664075513603554,
+        "precision": 0.9863984131482006,
+        "recall": 0.9472108843537415,
+        "by_mount": {
+          "bearing_housing": {
+            "rows": 14026,
+            "bearing_support": 2559,
+            "predicted_bearing": 2506,
+            "true_positives": 2485,
+            "false_negatives": 74,
+            "false_positives": 21,
+            "bearing_to_healthy": 56,
+            "healthy_to_bearing": 13,
+            "healthy_bearing_pair_errors": 69,
+            "f1": 0.981243830207305,
+            "precision": 0.9916201117318436,
+            "recall": 0.9710824540836264
+          },
+          "motor_base": {
+            "rows": 5974,
+            "bearing_support": 1116,
+            "predicted_bearing": 1023,
+            "true_positives": 996,
+            "false_negatives": 120,
+            "false_positives": 27,
+            "bearing_to_healthy": 115,
+            "healthy_to_bearing": 19,
+            "healthy_bearing_pair_errors": 134,
+            "f1": 0.9312762973352033,
+            "precision": 0.9736070381231672,
+            "recall": 0.8924731182795699
+          }
+        }
+      },
+      "weak_motor_base_support": 279,
+      "weak_motor_base_misses": 118,
+      "changes_from_v3": {
+        "bearing_rescued": 6,
+        "bearing_new_misses": 0,
+        "false_alarms_added": 3,
+        "false_alarms_removed": 0,
+        "healthy_false_alarms_added": 3
+      }
+    },
+    "weighted_050": {
+      "fold_macro_f1": [
+        0.9655209426408711,
+        0.9691852001561658,
+        0.9682788976490002,
+        0.9689121783445789,
+        0.9644604117023059
+      ],
+      "mean_macro_f1": 0.9672715260985842,
+      "gain_vs_v3": 4.555432236776902e-05,
+      "fold_wins": 2,
+      "bearing": {
+        "rows": 20000,
+        "bearing_support": 3675,
+        "predicted_bearing": 3529,
+        "true_positives": 3480,
+        "false_negatives": 195,
+        "false_positives": 49,
+        "bearing_to_healthy": 172,
+        "healthy_to_bearing": 33,
+        "healthy_bearing_pair_errors": 205,
+        "f1": 0.966129927817879,
+        "precision": 0.9861150467554548,
+        "recall": 0.9469387755102041,
+        "by_mount": {
+          "bearing_housing": {
+            "rows": 14026,
+            "bearing_support": 2559,
+            "predicted_bearing": 2506,
+            "true_positives": 2485,
+            "false_negatives": 74,
+            "false_positives": 21,
+            "bearing_to_healthy": 56,
+            "healthy_to_bearing": 13,
+            "healthy_bearing_pair_errors": 69,
+            "f1": 0.981243830207305,
+            "precision": 0.9916201117318436,
+            "recall": 0.9710824540836264
+          },
+          "motor_base": {
+            "rows": 5974,
+            "bearing_support": 1116,
+            "predicted_bearing": 1023,
+            "true_positives": 995,
+            "false_negatives": 121,
+            "false_positives": 28,
+            "bearing_to_healthy": 116,
+            "healthy_to_bearing": 20,
+            "healthy_bearing_pair_errors": 136,
+            "f1": 0.930341280972417,
+            "precision": 0.9726295210166178,
+            "recall": 0.8915770609318996
+          }
+        }
+      },
+      "weak_motor_base_support": 279,
+      "weak_motor_base_misses": 119,
+      "changes_from_v3": {
+        "bearing_rescued": 5,
+        "bearing_new_misses": 0,
+        "false_alarms_added": 5,
+        "false_alarms_removed": 1,
+        "healthy_false_alarms_added": 5
+      }
+    },
+    "weighted_045": {
+      "fold_macro_f1": [
+        0.9650779671087584,
+        0.9687400328631728,
+        0.9680566246668659,
+        0.9691347678937803,
+        0.96490814027376
+      ],
+      "mean_macro_f1": 0.9671835065612674,
+      "gain_vs_v3": -4.2465214949127807e-05,
+      "fold_wins": 2,
+      "bearing": {
+        "rows": 20000,
+        "bearing_support": 3675,
+        "predicted_bearing": 3537,
+        "true_positives": 3483,
+        "false_negatives": 192,
+        "false_positives": 54,
+        "bearing_to_healthy": 169,
+        "healthy_to_bearing": 38,
+        "healthy_bearing_pair_errors": 207,
+        "f1": 0.9658901830282862,
+        "precision": 0.9847328244274809,
+        "recall": 0.9477551020408164,
+        "by_mount": {
+          "bearing_housing": {
+            "rows": 14026,
+            "bearing_support": 2559,
+            "predicted_bearing": 2506,
+            "true_positives": 2485,
+            "false_negatives": 74,
+            "false_positives": 21,
+            "bearing_to_healthy": 56,
+            "healthy_to_bearing": 13,
+            "healthy_bearing_pair_errors": 69,
+            "f1": 0.981243830207305,
+            "precision": 0.9916201117318436,
+            "recall": 0.9710824540836264
+          },
+          "motor_base": {
+            "rows": 5974,
+            "bearing_support": 1116,
+            "predicted_bearing": 1031,
+            "true_positives": 998,
+            "false_negatives": 118,
+            "false_positives": 33,
+            "bearing_to_healthy": 113,
+            "healthy_to_bearing": 25,
+            "healthy_bearing_pair_errors": 138,
+            "f1": 0.9296693060083838,
+            "precision": 0.967992240543162,
+            "recall": 0.8942652329749103
+          }
+        }
+      },
+      "weak_motor_base_support": 279,
+      "weak_motor_base_misses": 116,
+      "changes_from_v3": {
+        "bearing_rescued": 8,
+        "bearing_new_misses": 0,
+        "false_alarms_added": 9,
+        "false_alarms_removed": 0,
+        "healthy_false_alarms_added": 9
+      }
+    }
+  }
+}
